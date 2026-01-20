@@ -1,0 +1,5 @@
+set size ratio 1.0
+set palette rgbformula 22, 13, -31
+set cbrange [0:300]
+set view map
+do for [i=20:499] {splot sprintf("./result_Et/E_t%d.dat", i) with pm3d; pause 0.05}

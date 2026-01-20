@@ -1,0 +1,5 @@
+set terminal gif animate delay 1
+set output "E(t)_PML_Mur2.gif"
+set cbrange [0:1.0e-7]
+do for [i=20:249] {splot sprintf("./result_Et/E_t%d.dat", i) with pm3d; pause 0.05}
+set output
